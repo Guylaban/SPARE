@@ -1,0 +1,36 @@
+{
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 (Apache-2.0), MuJoCo renders",
+  "setup": "A",
+  "n_clips": 11,
+  "head_box": [
+    275,
+    100,
+    130,
+    85
+  ],
+  "speed_rank_rho": 0.8883849927775,
+  "R_within_tx": {
+    "median": 0.7378,
+    "min": 0.2703,
+    "max": 0.8126,
+    "n": 11
+  },
+  "R_within_ty": {
+    "median": 0.6093,
+    "min": 0.4027,
+    "max": 0.8147,
+    "n": 11
+  },
+  "R_within_roll": {
+    "median": 0.5295,
+    "min": 0.2272,
+    "max": 0.8703,
+    "n": 11
+  },
+  "R_within_depth": {
+    "median": 0.5779,
+    "min": 0.0373,
+    "max": 0.932,
+    "n": 11
+  }
+}

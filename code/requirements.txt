@@ -1,0 +1,14 @@
+# versions the release was produced with (Python 3.13.2, ffmpeg 8.1.1)
+numpy==2.1.0
+scipy==1.17.1
+opencv-python==4.13.0.92
+librosa==0.11.0
+soundfile==0.13.1
+pandas==3.0.1
+matplotlib==3.10.8
+# only for extract_spectral.py
+pyAudioAnalysis==0.3.14
+audioop-lts; python_version >= "3.13"
+standard-aifc; python_version >= "3.13"
+standard-sunau; python_version >= "3.13"
+standard-chunk; python_version >= "3.13"

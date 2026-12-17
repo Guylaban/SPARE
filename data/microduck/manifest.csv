@@ -1,0 +1,15 @@
+clip,setup,evaluated_setup,n_frames,duration_s,pollen_duration_s,source,sha256
+angry,A,1,78,2.6,2.6,pollen-robotics/microduck-emotions@b9b49d9:videos/angry.mp4,6efb06410cb81eae5713b6a28a078f70e0cbbb1e34f6f6834244184dc747c6ef
+curious,A,1,90,3.0,3.0,pollen-robotics/microduck-emotions@b9b49d9:videos/curious.mp4,175d2049723b721d997331f843d571159a10794fc33dda3c5bdb72328125caac
+defiant,A,1,66,2.2,2.2,pollen-robotics/microduck-emotions@b9b49d9:videos/defiant.mp4,a63450a70e4c72bb2a1380cbc66ab96bcdef3ac745b5f23b400cc3380bcbafdc
+devastated,B,0,318,10.6,8.0,pollen-robotics/microduck-emotions@b9b49d9:videos/devastated.mp4,d57556a45bdd64aa980d40786c0939d01357dc8238807e3d4b87516e6146da6b
+excited,A,1,102,3.4,3.4,pollen-robotics/microduck-emotions@b9b49d9:videos/excited.mp4,4873f7a7108f0e06d1d74268e897a7e4ba58aa35d7f25d808951b5d20c0573d4
+impatient,A,1,78,2.6,2.6,pollen-robotics/microduck-emotions@b9b49d9:videos/impatient.mp4,48c9f48ed09df52ab488ec8e0075d02527e5b0e2a8df7f7f7bff9268b2a72843
+laugh,A,1,90,3.0,3.0,pollen-robotics/microduck-emotions@b9b49d9:videos/laugh.mp4,95c8553e6e4deffeee0017b14eb6ae0d54f24b1159fa459fb12f276f3076d752
+mmh,A,1,60,2.0,2.0,pollen-robotics/microduck-emotions@b9b49d9:videos/mmh.mp4,e82d903ef7fb9de1c069e868274731ad788d68be428c97a7471d675b81299242
+mock,A,1,78,2.6,2.6,pollen-robotics/microduck-emotions@b9b49d9:videos/mock.mp4,d2915dd9a820a62d13b9cad62a4499774225cc3d77d1f722ad90d75bb8c6ab7b
+no,A,1,54,1.8,1.8,pollen-robotics/microduck-emotions@b9b49d9:videos/no.mp4,021be98fcd18d674b0a1d96db411a530e85b877798636a0dd1d34a4193a65933
+play_dead,C,0,225,7.5,7.5,pollen-robotics/microduck-emotions@b9b49d9:videos/play_dead.mp4,bce95e455dca023ea84eb21d58bfbe9167a0ca6d736de94587189cf1f96bf380
+sad,B,0,249,8.3,7.5,pollen-robotics/microduck-emotions@b9b49d9:videos/sad.mp4,96a48e8f7f9a5c7ecb122e9129eb74b99b0af3abf9f730b1afa5451ae7c48c34
+yes,A,1,45,1.5,1.5,pollen-robotics/microduck-emotions@b9b49d9:videos/yes.mp4,1bb8a9bed4fafb571820880d7ac5e002b0dbd6f5b097790009d5f97c96e199cb
+yes_fast,A,1,45,1.5,1.5,pollen-robotics/microduck-emotions@b9b49d9:videos/yes_fast.mp4,1a0dd982154484932503431aaa919cd4c15b220ac42e0ccd7b24a5280309fca6

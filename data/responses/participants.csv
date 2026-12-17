@@ -1,0 +1,101 @@
+participant_id,country,year_of_birth,age_at_study,gender,session_date,survey_duration_s,progress_pct,finished,response_type,distribution_channel,user_language,instructions_first_click_s,instructions_last_click_s,instructions_page_submit_s,instructions_click_count,attention_check_response,attention_check_n_selected,attention_check_passed,completion_code_ok
+1,United States of America,1977,49,Female,2026-03-28,676,100,TRUE,IP Address,anonymous,EN,59.072,59.072,61.794,1,Joy_5,1,1,1
+2,United Kingdom of Great Britain and Northern Ireland,1963,63,Female,2026-03-28,703,100,TRUE,IP Address,anonymous,EN,4.146,119.82000000000001,120.64500000000001,33,Joy_5,1,1,1
+3,United Kingdom of Great Britain and Northern Ireland,1983,43,Male,2026-03-28,705,100,TRUE,IP Address,anonymous,EN,70.239,70.239,74.639,1,Joy_5,1,1,1
+4,United States of America,1976,50,Male,2026-03-28,741,100,TRUE,IP Address,anonymous,EN,10.949,175.769,180.02499999999998,8,Joy_5,1,1,1
+5,United States of America,1998,28,Male,2026-03-28,668,100,TRUE,IP Address,anonymous,EN,40.287,52.237,55.281,9,Joy_5,1,1,1
+6,United States of America,1983,43,Male,2026-03-28,743,100,TRUE,IP Address,anonymous,EN,14.629,14.629,41.751,1,Joy_5,1,1,1
+7,United Kingdom of Great Britain and Northern Ireland,1955,71,Male,2026-03-28,766,100,TRUE,IP Address,anonymous,EN,7.379,57.398,58.224000000000004,22,Joy_5,1,1,0
+8,United States of America,1984,42,Male,2026-03-28,707,100,TRUE,IP Address,anonymous,EN,53.012,53.012,56.278,1,Joy_5,1,1,1
+9,United Kingdom of Great Britain and Northern Ireland,1962,64,Male,2026-03-28,735,100,TRUE,IP Address,anonymous,EN,55.96,55.96,84.394,1,Joy_5,1,1,1
+10,United States of America,1964,62,Female,2026-03-28,750,100,TRUE,IP Address,anonymous,EN,98.903,98.903,102.165,1,Joy_5,1,1,0
+11,United Kingdom of Great Britain and Northern Ireland,1961,65,Male,2026-03-28,785,100,TRUE,IP Address,anonymous,EN,101.931,101.931,104.607,1,Joy_5,1,1,1
+12,United Kingdom of Great Britain and Northern Ireland,1964,62,Male,2026-03-28,710,100,TRUE,IP Address,anonymous,EN,0.797,125.631,126.535,82,Joy_5,1,1,1
+13,United States of America,1977,49,Male,2026-03-28,783,100,TRUE,IP Address,anonymous,EN,60.981,116.21000000000001,118.14500000000001,9,Joy_5,1,1,0
+14,United Kingdom of Great Britain and Northern Ireland,1986,40,Male,2026-03-28,614,100,TRUE,IP Address,anonymous,EN,128.107,159.86700000000002,160.937,29,Amusement_4;Interest_4;Pride_4;Joy_5;Pleasure_4;Contentment_4;Love_4;Admiration_4;Relief_4;Compassion_4;Sadness_4;Guilt_4;Anger_4;Hate_5;Contempt_4;Disgust_4;Fear_4;Disappointment_4;Shame_4;Regret_4;None;Other,22,0,1
+15,United Kingdom of Great Britain and Northern Ireland,1971,55,Female,2026-03-28,861,100,TRUE,IP Address,anonymous,EN,25.859,97.155,98.85,7,Joy_5,1,1,0
+16,United Kingdom of Great Britain and Northern Ireland,1970,56,Male,2026-03-28,877,100,TRUE,IP Address,anonymous,EN,61.629000000000005,288.92499999999995,289.68699999999995,78,Amusement_5;Interest_5;Pride_5;Joy_5;Pleasure_5;Contentment_5;Love_5;Admiration_5;Relief_5;Compassion_5;Sadness_5;Guilt_5;Anger_5;Hate_5;Contempt_5;Disgust_5;Fear_5;Disappointment_5;Shame_5;Regret_5,20,0,1
+17,United States of America,1981,45,Male,2026-03-28,851,100,TRUE,IP Address,anonymous,EN,44.898,44.898,47.077,1,Joy_5,1,1,1
+18,United Kingdom of Great Britain and Northern Ireland,1986,40,Male,2026-03-28,834,100,TRUE,IP Address,anonymous,EN,27.096,54.897,56.819,3,Joy_5,1,1,0
+19,United Kingdom of Great Britain and Northern Ireland,1997,29,Female,2026-03-28,698,100,TRUE,IP Address,anonymous,EN,3.661,50.528000000000006,51.505,9,Joy_5,1,1,1
+20,United Kingdom of Great Britain and Northern Ireland,1983,43,Male,2026-03-28,931,100,TRUE,IP Address,anonymous,EN,174.122,174.122,188.708,1,Joy_5,1,1,0
+21,United States of America,1971,55,Female,2026-03-28,849,100,TRUE,IP Address,anonymous,EN,73.327,73.327,77.81,1,Joy_5,1,1,1
+22,United States of America,1992,34,Male,2026-03-28,633,100,TRUE,IP Address,anonymous,EN,1.7,82.93299999999999,83.48599999999999,50,Joy_3;Joy_5,2,0,1
+23,United Kingdom of Great Britain and Northern Ireland,1982,44,Female,2026-03-28,859,100,TRUE,IP Address,anonymous,EN,34.491,91.339,92.459,6,Joy_5,1,1,1
+24,United Kingdom of Great Britain and Northern Ireland,1964,62,Female,2026-03-28,859,100,TRUE,IP Address,anonymous,EN,70.733,70.733,72.814,1,Joy_5,1,1,1
+25,United States of America,1984,42,Male,2026-03-28,859,100,TRUE,IP Address,anonymous,EN,14.905,42.83,44.604,12,Joy_5,1,1,1
+26,United Kingdom of Great Britain and Northern Ireland,1984,42,Female,2026-03-28,994,100,TRUE,IP Address,anonymous,EN,24.997,102.899,104.848,5,Joy_5,1,1,1
+27,United States of America,1953,73,Female,2026-03-28,990,100,TRUE,IP Address,anonymous,EN,145.606,145.606,147.859,1,Joy_5,1,1,1
+28,United States of America,1978,48,Female,2026-03-28,1099,100,TRUE,IP Address,anonymous,EN,98.616,98.616,105.588,1,Joy_5,1,1,1
+29,United Kingdom of Great Britain and Northern Ireland,1971,55,Female,2026-03-28,1160,100,TRUE,IP Address,anonymous,EN,28.188,226.554,227.835,5,Joy_5,1,1,1
+30,United States of America,1993,33,Male,2026-03-28,599,100,TRUE,IP Address,anonymous,EN,0.401,66.215,68.697,2,Joy_5,1,1,1
+31,United Kingdom of Great Britain and Northern Ireland,1984,42,Female,2026-03-28,822,100,TRUE,IP Address,anonymous,EN,53.465,53.465,55.335,1,Joy_5,1,1,1
+32,United States of America,1983,43,Female,2026-03-28,1010,100,TRUE,IP Address,anonymous,EN,95.464,95.464,100.554,1,Joy_5,1,1,1
+33,United States of America,1984,42,Female,2026-03-28,854,100,TRUE,IP Address,anonymous,EN,54.819,54.819,59.686,1,Joy_5,1,1,1
+34,United Kingdom of Great Britain and Northern Ireland,1974,52,Female,2026-03-28,1079,100,TRUE,IP Address,anonymous,EN,123.87,123.87,126.071,1,Joy_5,1,1,1
+35,United Kingdom of Great Britain and Northern Ireland,1959,67,Female,2026-03-28,1189,100,TRUE,IP Address,anonymous,EN,20.232,101.459,103.488,13,Joy_5,1,1,1
+36,United States of America,1999,27,Female,2026-03-28,718,100,TRUE,IP Address,anonymous,EN,26.751,26.751,30.502,1,Joy_5,1,1,1
+37,United States of America,1980,46,Male,2026-03-28,921,100,TRUE,IP Address,anonymous,EN,6.075,58.303,60.439,39,Joy_5,1,1,1
+38,United States of America,2001,25,Female,2026-03-28,775,100,TRUE,IP Address,anonymous,EN,46.24,46.24,48.47,1,Joy_5,1,1,1
+39,United Kingdom of Great Britain and Northern Ireland,1981,45,Male,2026-03-28,698,100,TRUE,IP Address,anonymous,EN,68.261,68.261,73.297,1,Joy_5,1,1,1
+40,United States of America,1976,50,Male,2026-03-28,686,100,TRUE,IP Address,anonymous,EN,34.575,34.575,37.265,1,Joy_5,1,1,1
+41,United States of America,1958,68,Female,2026-03-28,803,100,TRUE,IP Address,anonymous,EN,4.915,61.343,63.17,2,Joy_5,1,1,1
+42,United Kingdom of Great Britain and Northern Ireland,1972,54,Male,2026-03-28,611,100,TRUE,IP Address,anonymous,EN,2.263,53.63,54.874,8,Joy_5,1,1,1
+43,United States of America,1959,67,Female,2026-03-28,859,100,TRUE,IP Address,anonymous,EN,64.852,64.852,73.803,1,Joy_5,1,1,1
+44,United States of America,1992,34,Female,2026-03-28,1177,100,TRUE,IP Address,anonymous,EN,181.982,181.982,191.401,1,Joy_5,1,1,1
+45,United Kingdom of Great Britain and Northern Ireland,1980,46,Female,2026-03-28,1110,100,TRUE,IP Address,anonymous,EN,44.039,104.738,106.32000000000001,7,Joy_5,1,1,1
+46,United Kingdom of Great Britain and Northern Ireland,1960,66,Female,2026-03-28,1170,100,TRUE,IP Address,anonymous,EN,1.697,128.908,129.707,35,Joy_5,1,1,1
+47,United States of America,1967,59,Female,2026-03-28,1322,100,TRUE,IP Address,anonymous,EN,12.239,143.029,147.114,4,Joy_5,1,1,1
+48,United Kingdom of Great Britain and Northern Ireland,1972,54,Male,2026-03-28,673,100,TRUE,IP Address,anonymous,EN,31.497,31.497,34.361,1,Joy_5,1,1,1
+49,United States of America,1986,40,Male,2026-03-28,699,100,TRUE,IP Address,anonymous,EN,28.93,47.051,64.238,2,Joy_5,1,1,1
+50,United Kingdom of Great Britain and Northern Ireland,1974,52,Female,2026-03-28,1183,100,TRUE,IP Address,anonymous,EN,97.424,97.424,99.353,1,Joy_5,1,1,1
+51,United States of America,1958,68,Female,2026-03-28,877,100,TRUE,IP Address,anonymous,EN,49.552,49.552,56.801,1,Joy_5,1,1,1
+52,United Kingdom of Great Britain and Northern Ireland,1972,54,Female,2026-03-28,679,100,TRUE,IP Address,anonymous,EN,42.312,42.312,46.129,1,Joy_5,1,1,1
+53,United Kingdom of Great Britain and Northern Ireland,1966,60,Female,2026-03-28,1275,100,TRUE,IP Address,anonymous,EN,28.344,278.159,279.296,42,Joy_5,1,1,1
+54,United Kingdom of Great Britain and Northern Ireland,!((&,,Female,2026-03-28,1002,100,TRUE,IP Address,anonymous,EN,4.333,58.007,58.809,16,Joy_5,1,1,0
+55,United States of America,1988,38,Female,2026-03-28,867,100,TRUE,IP Address,anonymous,EN,1.259,48.397,51.957,3,Joy_5,1,1,1
+56,United Kingdom of Great Britain and Northern Ireland,1978,48,Female,2026-03-28,892,100,TRUE,IP Address,anonymous,EN,122.887,122.887,124.998,1,Joy_5,1,1,1
+57,United Kingdom of Great Britain and Northern Ireland,1964,62,Female,2026-03-28,905,100,TRUE,IP Address,anonymous,EN,104.747,104.747,107.81899999999999,1,Joy_5,1,1,1
+58,United States of America,1988,38,Male,2026-03-28,662,100,TRUE,IP Address,anonymous,EN,38.078,109.50800000000001,110.59200000000001,50,Joy_5,1,1,1
+59,United Kingdom of Great Britain and Northern Ireland,1968,58,Male,2026-03-28,817,100,TRUE,IP Address,anonymous,EN,100.874,100.874,104.534,1,Joy_5,1,1,1
+60,United Kingdom of Great Britain and Northern Ireland,1984,42,Female,2026-03-28,549,100,TRUE,IP Address,anonymous,EN,74.066,74.066,75.53999999999999,1,Joy_5,1,1,1
+61,United States of America,1963,63,Male,2026-03-28,1098,100,TRUE,IP Address,anonymous,EN,82.407,82.407,96.199,1,Joy_5,1,1,1
+62,United Kingdom of Great Britain and Northern Ireland,1970,56,Male,2026-03-28,890,100,TRUE,IP Address,anonymous,EN,21.18,47.979,49.689,4,Joy_5,1,1,1
+63,United Kingdom of Great Britain and Northern Ireland,1956,70,Female,2026-03-28,1254,100,TRUE,IP Address,anonymous,EN,17.58,87.732,89.504,8,Joy_5,1,1,1
+64,United States of America,1965,61,Female,2026-03-28,1203,100,TRUE,IP Address,anonymous,EN,62.194,62.194,71.148,1,Joy_5,1,1,1
+65,United States of America,1975,51,Male,2026-03-28,585,100,TRUE,IP Address,anonymous,EN,36.181,110.658,113.277,43,Joy_5,1,1,1
+66,United Kingdom of Great Britain and Northern Ireland,1972,54,Female,2026-03-28,1459,100,TRUE,IP Address,anonymous,EN,9.975,144.822,145.762,6,Joy_5,1,1,1
+67,United Kingdom of Great Britain and Northern Ireland,1974,52,Female,2026-03-28,1108,100,TRUE,IP Address,anonymous,EN,17.074,115.20400000000001,116.57400000000001,9,Joy_5,1,1,1
+68,United States of America,1947,79,Female,2026-03-28,1286,100,TRUE,IP Address,anonymous,EN,124.471,124.471,129.421,1,Joy_5,1,1,1
+69,United States of America,1984,42,non-binary,2026-03-28,465,100,TRUE,IP Address,anonymous,EN,18.033,38.633,40.586,11,Joy_5,1,1,1
+70,United States of America,1994,32,Female,2026-03-28,670,100,TRUE,IP Address,anonymous,EN,19.894,59.261,63.228,2,Joy_5,1,1,0
+71,United States of America,1973,53,Female,2026-03-28,2098,100,TRUE,IP Address,anonymous,EN,451.986,470.12899999999996,471.54499999999996,3,Joy_5,1,1,1
+72,United States of America,2003,23,Male,2026-03-28,889,100,TRUE,IP Address,anonymous,EN,96.261,96.261,108.401,1,Joy_5,1,1,1
+73,United States of America,1978,48,Male,2026-03-28,952,100,TRUE,IP Address,anonymous,EN,66.29599999999999,159.197,160.946,5,Joy_5,1,1,0
+74,United Kingdom of Great Britain and Northern Ireland,1990,36,Female,2026-03-28,937,100,TRUE,IP Address,anonymous,EN,91.233,91.233,94.041,1,Joy_5,1,1,1
+75,United Kingdom of Great Britain and Northern Ireland,1979,47,Female,2026-03-28,1458,100,TRUE,IP Address,anonymous,EN,32.714,118.148,119.1,5,Joy_5,1,1,1
+76,United States of America,1987,39,Female,2026-03-28,1866,100,TRUE,IP Address,anonymous,EN,0.896,102.626,104.394,6,Joy_5,1,1,1
+77,United States of America,1976,50,Female,2026-03-28,608,100,TRUE,IP Address,anonymous,EN,35.683,35.683,38.715,1,Joy_5,1,1,1
+78,United Kingdom of Great Britain and Northern Ireland,1982,44,Male,2026-03-28,885,100,TRUE,IP Address,anonymous,EN,364.612,364.612,369.189,1,Joy_5,1,1,1
+79,United States of America,1996,30,Male,2026-03-28,673,100,TRUE,IP Address,anonymous,EN,76.221,76.221,78.151,1,Joy_5,1,1,1
+80,United States of America,2007,19,Female,2026-03-28,486,100,TRUE,IP Address,anonymous,EN,19.549,34.365,39.555,5,Joy_5,1,1,1
+81,United Kingdom of Great Britain and Northern Ireland,1992,34,Female,2026-03-28,714,100,TRUE,IP Address,anonymous,EN,16.856,62.464,63.474,8,Joy_5,1,1,1
+82,United Kingdom of Great Britain and Northern Ireland,1985,41,Female,2026-03-28,1258,100,TRUE,IP Address,anonymous,EN,43.637,330.383,331.702,5,Joy_5,1,1,0
+83,United Kingdom of Great Britain and Northern Ireland,1976,50,Female,2026-03-28,676,100,TRUE,IP Address,anonymous,EN,91.214,108.425,110.25399999999999,6,Joy_5,1,1,1
+84,United Kingdom of Great Britain and Northern Ireland,1962,64,Male,2026-03-28,591,100,TRUE,IP Address,anonymous,EN,49.28,79.128,81.934,4,Joy_5;Pleasure_5;None,3,0,1
+85,United States of America,1966,60,Female,2026-03-28,1065,100,TRUE,IP Address,anonymous,EN,1.474,98.68799999999999,100.065,47,Joy_5,1,1,1
+86,United States of America,1996,30,Female,2026-03-28,1880,100,TRUE,IP Address,anonymous,EN,718.455,737.621,739.729,8,Joy_5,1,1,1
+87,United States of America,1985,41,Female,2026-03-28,1307,100,TRUE,IP Address,anonymous,EN,52.74,52.74,63.884,1,Joy_5,1,1,0
+88,United States of America,1999,27,Female,2026-03-28,805,100,TRUE,IP Address,anonymous,EN,1.19,49.411,50.477,5,Joy_5,1,1,1
+89,United States of America,1993,33,Male,2026-03-28,1018,100,TRUE,IP Address,anonymous,EN,2.696,177.655,179.233,17,Joy_5,1,1,1
+90,United States of America,2005,21,Female,2026-03-28,505,100,TRUE,IP Address,anonymous,EN,47.841,55.409,59.916,3,Joy_5,1,1,1
+91,United Kingdom of Great Britain and Northern Ireland,1974,52,Female,2026-03-28,951,100,TRUE,IP Address,anonymous,EN,57.978,59.614,62.834,2,Joy_5,1,1,1
+92,United Kingdom of Great Britain and Northern Ireland,1967,59,Male,2026-03-28,1449,100,TRUE,IP Address,anonymous,EN,96.565,185.917,188.147,28,Relief_1;Amusement_4;Amusement_5;Interest_5;Pride_5;Joy_5;Pleasure_5;Contentment_4;Love_1;Love_5;Admiration_4;Compassion_4;Sadness_1;Guilt_1;Anger_2;Hate_1;Hate_5;Contempt_1;Contempt_4;Disgust_1;Fear_1;Disappointment_1;Shame_1;Regret_2,24,0,1
+93,United Kingdom of Great Britain and Northern Ireland,1969,57,Female,2026-03-28,1157,100,TRUE,IP Address,anonymous,EN,121.369,121.369,124.461,1,Joy_5,1,1,1
+94,United Kingdom of Great Britain and Northern Ireland,1972,54,Male,2026-03-28,866,100,TRUE,IP Address,anonymous,EN,47.527,47.527,49.271,1,Joy_5,1,1,1
+95,United States of America,1978,48,Female,2026-03-28,636,100,TRUE,IP Address,anonymous,EN,99.70599999999999,99.70599999999999,102.63,1,Joy_5,1,1,1
+96,United States of America,1990,36,Female,2026-03-28,582,100,TRUE,IP Address,anonymous,EN,3.473,36.217,38.432,9,Joy_5,1,1,0
+97,United States of America,1992,34,Male,2026-03-28,967,100,TRUE,IP Address,anonymous,EN,222.613,222.613,224.118,1,Joy_5,1,1,1
+98,United Kingdom of Great Britain and Northern Ireland,1946,80,Male,2026-03-28,919,100,TRUE,IP Address,anonymous,EN,47.226,47.226,51.64,1,Joy_5,1,1,1
+99,United States of America,1979,47,Female,2026-03-28,1337,100,TRUE,IP Address,anonymous,EN,40.559,273.666,274.963,13,Joy_5,1,1,1
+100,United Kingdom of Great Britain and Northern Ireland,1973,53,Male,2026-03-28,643,100,TRUE,IP Address,anonymous,EN,10.016,68.749,70.042,5,Joy_5,1,1,1

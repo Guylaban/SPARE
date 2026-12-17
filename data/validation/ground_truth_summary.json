@@ -1,0 +1,80 @@
+{
+  "library": "pollen-robotics/reachy-mini-emotions-library",
+  "revision": "152e84b8f46b88c4b52dd34bbef6975637366177",
+  "clips_matched": 19,
+  "spec_R_lateral": {
+    "n": 19,
+    "median": 0.8389397069687429,
+    "p25": 0.697065536737258
+  },
+  "spec_R_vertical": {
+    "n": 19,
+    "median": 0.9290740490163051,
+    "p25": 0.7551449525001509
+  },
+  "spec_R_depth": {
+    "n": 19,
+    "median": 0.7046717387286342,
+    "p25": 0.5760150140634458
+  },
+  "spec_abs_r_roll": {
+    "n": 12,
+    "median": 0.898291623735178,
+    "p25": 0.7395460985588508
+  },
+  "spec_roll_abs_slope": {
+    "n": 12,
+    "median": 1.246812264824496,
+    "p25": 0.899113592255444
+  },
+  "spec_roll_rms_err_deg": {
+    "n": 12,
+    "median": 3.809993566542704,
+    "p25": 3.1593502021628685
+  },
+  "spec_roll_speed_ratio": {
+    "n": 12,
+    "median": 0.9876542236299164,
+    "p25": 0.6040873138356838
+  },
+  "spec_abs_r_antenna_L": {
+    "n": 17,
+    "median": 0.9009027226567654,
+    "p25": 0.7244491610059756
+  },
+  "spec_antenna_L_abs_slope": {
+    "n": 17,
+    "median": 0.8188572427316702,
+    "p25": 0.6999307457807328
+  },
+  "spec_antenna_L_rms_err_deg": {
+    "n": 17,
+    "median": 8.727397299953758,
+    "p25": 6.372949781778293
+  },
+  "spec_antenna_L_speed_ratio": {
+    "n": 17,
+    "median": 0.8717883108742622,
+    "p25": 0.7660420172212753
+  },
+  "spec_abs_r_antenna_R": {
+    "n": 17,
+    "median": 0.9351898732933306,
+    "p25": 0.7959580389490324
+  },
+  "spec_antenna_R_abs_slope": {
+    "n": 17,
+    "median": 0.8714186824175397,
+    "p25": 0.8244977728734033
+  },
+  "spec_antenna_R_rms_err_deg": {
+    "n": 17,
+    "median": 8.856390218102886,
+    "p25": 6.624765759734488
+  },
+  "spec_antenna_R_speed_ratio": {
+    "n": 17,
+    "median": 0.9252360867582775,
+    "p25": 0.7860879707891448
+  }
+}

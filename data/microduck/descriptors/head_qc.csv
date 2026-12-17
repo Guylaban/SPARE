@@ -1,0 +1,15 @@
+clip,n_frames,detection_rate,median_inliers,route
+angry,78,0.41,5.0,generic
+curious,90,1.0,17.0,generic
+defiant,66,1.0,24.0,generic
+devastated,318,1.0,20.0,generic
+excited,102,1.0,25.5,generic
+impatient,78,1.0,23.5,generic
+laugh,90,1.0,22.5,generic
+mmh,60,1.0,33.5,generic
+mock,78,1.0,19.5,generic
+no,54,1.0,29.5,generic
+play_dead,225,0.231,3.0,generic
+sad,249,0.779,21.0,generic
+yes,45,1.0,39.0,generic
+yes_fast,45,1.0,37.0,generic

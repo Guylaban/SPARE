@@ -1,0 +1,21 @@
+The SPARE data (everything under data/: stimuli, responses and descriptor
+tables) is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0).
+
+Copyright (c) 2026 Guy Laban, Amit Rogel and Elmira Yadollahi
+
+You are free to share (copy and redistribute the material in any medium or
+format) and adapt (remix, transform and build upon the material) for any
+purpose, even commercially, provided you give appropriate credit, provide a
+link to the licence, and indicate if changes were made.
+
+Third-party material: the moves and sounds shown in data/stimuli/ come from Pollen
+Robotics' Reachy Mini Emotions Library (Apache-2.0), and the renders in
+data/microduck/stimuli/ are Pollen Robotics' Microduck Emotions (Apache-2.0). See
+the NOTICE.md in each folder.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The video clips in data/stimuli/ record a Reachy Mini robot playing moves from the
+Reachy Mini Emotions Library by Pollen Robotics, licensed under Apache-2.0:
+https://huggingface.co/datasets/pollen-robotics/reachy-mini-emotions-library

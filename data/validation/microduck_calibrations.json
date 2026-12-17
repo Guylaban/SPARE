@@ -1,0 +1,5 @@
+{
+  "A": {"head_box": [275, 100, 130, 85], "clips": ["angry", "curious", "defiant", "excited", "impatient", "laugh", "mmh", "mock", "no", "yes", "yes_fast"]},
+  "B": {"head_box": [245, 65, 125, 68], "clips": ["devastated", "sad"]},
+  "C": {"head_box": [265, 82, 125, 72], "clips": ["play_dead"]}
+}
