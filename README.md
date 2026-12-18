@@ -572,7 +572,7 @@ library as well as this release when you reuse the clips.
 ## Maintenance and sharing new entries
 
 The code is maintained at <https://github.com/Guylaban/SPARE> and the dataset is
-deposited on Zenodo: <https://doi.org/10.5281/zenodo.25243163>.
+deposited on Hugging Face: <https://doi.org/10.57967/hf/12563>.
 Please report problems and ask questions in the repository's issue tracker. We release
 fixes as new tagged versions.
 
@@ -605,6 +605,9 @@ contain no people, only the robot.
 Guy Laban, Amit Rogel, and Elmira Yadollahi. 2027. SPARE: A Dataset of Signals
 and Perceptions of Affect in Robot Expression. In *Proceedings of the 22nd
 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)*.
+
+The dataset: Guy Laban, Amit Rogel, and Elmira Yadollahi. 2026. SPARE. Hugging Face.
+<https://doi.org/10.57967/hf/12563>
 
 Please also credit Pollen Robotics' Reachy Mini Emotions Library, whose moves and
 sounds the clips show. Machine-readable citation details are in `CITATION.cff`.

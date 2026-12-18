@@ -3,7 +3,8 @@ message: If you use SPARE, please cite the paper and this dataset.
 title: "SPARE: A Dataset of Signals and Perceptions of Affect in Robot Expression"
 type: dataset
 version: 1.0.0
-doi: 10.5281/zenodo.25243163
+doi: 10.57967/hf/12563
+url: https://huggingface.co/datasets/guylaban/SPARE
 license: [CC-BY-4.0, MIT]
 repository-code: https://github.com/Guylaban/SPARE
 authors:
