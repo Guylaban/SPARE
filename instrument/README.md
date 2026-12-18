@@ -38,12 +38,11 @@ can be collected for another robot.
    the circle and the closer it is to the rim of the wheel, the stronger the
    emotion", that each word stands for a family of related emotions, and to
    choose *None* or *Other* only when no family fits. The practice asks them to
-   "choose the most intense version of Joy to continue": the page can be
-   submitted only when *Joy_5*, and no other circle, is selected. The selection
-   serves as the attention check. As run, the page required *Joy_5* to be among
-   the selections but did not block further circles: 95 participants selected
-   only *Joy_5* and five selected other circles as well (`attention_check_*` in
-   `CODEBOOK.md`). This file enforces *Joy_5* alone.
+   "choose the most intense version of Joy to continue". The practice page is
+   the attention check. When we ran the study, the page required *Joy_5* but
+   also accepted extra circles: 95 participants selected only *Joy_5* and five
+   selected other circles as well (`attention_check_*` in `CODEBOOK.md`). The
+   survey file released here accepts *Joy_5* alone.
 4. **Ten trial blocks**, one per clip, in random order (block randomiser, all
    ten shown, evenly presented). The order each participant saw was not
    exported. Each block has two pages, and there is no back button:
